@@ -13,11 +13,21 @@
 
 ---
 
+## Featured Projects / Основные проекты
+
+Раздел для новых самостоятельных разработок. Готовые проекты будут добавляться после реализации и проверки.
+
+This section is reserved for new independent projects. Completed projects will be added after implementation and testing.
+
+**Ближайший проект / Next project:** DocFlow — инструменты для анализа и форматирования документов Word / Word document inspection and formatting tools (planned).
+
+---
+
 ## 🇷🇺 Обо мне
 
 Я начинающий IT-специалист и разработчик. Интересуюсь искусственным интеллектом, веб-разработкой, автоматизацией и кибербезопасностью. Изучаю разные направления IT, развиваю практические навыки и собираю собственное портфолио.
 
-Имею опыт фриланса, системного администрирования и работы с людьми. Помимо технических задач, занимаюсь подготовкой и оформлением учебных и научных текстов: курсовых, дипломных и исследовательских работ.
+Имею опыт фриланса, системного администрирования и работы с людьми. Помимо технических задач, занимаюсь редактированием и оформлением документов, в том числе учебных и научных материалов.
 
 ### Практический опыт
 
@@ -37,7 +47,7 @@
 
 ### Услуги и сотрудничество
 
-Открыта к небольшим IT-задачам, работе с AI-инструментами, помощи с простыми сайтами и подготовке, редактированию и оформлению текстов. Рассматриваю новые направления фриланса и возможности профессионального роста. Сложность и объём каждой задачи обсуждаю индивидуально.
+Открыта к небольшим IT-задачам, работе с AI-инструментами, помощи с простыми сайтами и редактированию и оформлению документов. Рассматриваю новые направления фриланса и возможности профессионального роста. Сложность и объём каждой задачи обсуждаю индивидуально.
 
 ### Сильные стороны
 
@@ -49,7 +59,7 @@
 
 I'm an aspiring IT specialist and developer interested in artificial intelligence, web development, automation, and cybersecurity. I'm exploring different areas of IT, improving my practical skills, and building my own portfolio.
 
-I have experience in freelancing, system administration, and working with people. Alongside technical tasks, I work on academic writing, editing, and document formatting, including term papers, theses, and research-related materials.
+I have experience in freelancing, system administration, and working with people. Alongside technical tasks, I work on editing and document formatting, including academic and research-related materials.
 
 ### Practical experience
 
@@ -57,7 +67,7 @@ I have experience in freelancing, system administration, and working with people
 - Built an experimental AI assistant using Ollama (the original source code is no longer available).
 - Gained experience in system administration.
 - Completed small freelance IT tasks.
-- Worked on academic writing and document formatting.
+- Worked on editing and document formatting.
 
 ### AI experience
 
@@ -69,7 +79,7 @@ I have experience in freelancing, system administration, and working with people
 
 ### Services & collaboration
 
-I'm open to small IT tasks, AI-assisted workflows, basic website support, and writing, editing, and document formatting. I'm exploring new freelance opportunities and areas for professional growth. Project scope and complexity are discussed individually.
+I'm open to small IT tasks, AI-assisted workflows, basic website support, and editing and document formatting. I'm exploring new freelance opportunities and areas for professional growth. Project scope and complexity are discussed individually.
 
 ### Strengths
 
@@ -106,11 +116,10 @@ Technologies I've used in educational and personal projects.
 | Automation & Optimization | Workflow automation, process optimization |
 | Databases & DevOps | SQL, deployment, development workflows |
 
-## 📂 Projects / Проекты
+## Research & Education / Научная и учебная деятельность
 
-Портфолио в процессе формирования. Учебные и личные проекты будут добавляться по мере подготовки к публикации.
-
-Portfolio in progress. Educational and personal projects will be published as they become ready.
+- [Scientific Portfolio](https://github.com/ekoriandre/scientific-portfolio) — научные работы, публикации и достижения / research, publications and achievements (2025–2026).
+- Academic Projects — архив учебных разработок / educational project archive (preparing for publication).
 
 ## 📬 Contact / Контакты
 
